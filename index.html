@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joshua Choi (최영환) — PR Communications Lead</title>
+<meta name="description" content="홍보 15년차, B2C부터 B2B까지, 언론홍보부터 ESG 브랜딩까지. PR Communications 전문가 최영환의 포트폴리오 사이트입니다.">
+
+<!-- Open Graph (카톡/링크드인 공유 시 미리보기) -->
+<meta property="og:title" content="Joshua Choi — PR Communications Lead">
+<meta property="og:description" content="홍보 15년차 실무형 팀장. 스타트업부터 대기업까지 다양한 PR 경험.">
+<meta property="og:type" content="website">
+
+<!-- 파비콘 -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23ff8a80'/><text x='50' y='68' font-family='system-ui' font-size='52' font-weight='700' fill='%230a0e27' text-anchor='middle'>JC</text></svg>">
+
+<!-- Pretendard 폰트 -->
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --bg-dark: #0a0e27;
+  --bg-darker: #060920;
+  --accent: #ff8a80;
+  --accent-hover: #ffa39c;
+  --text-primary: #1a1a1a;
+  --text-secondary: #555;
+  --text-muted: #888;
+  --bg-light: #ffffff;
+  --bg-section: #f8f9fb;
+  --border: #e5e7eb;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--text-primary);
+  background: var(--bg-light);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  word-break: keep-all;
+}
+
+a { color: inherit; text-decoration: none; }
+
+/* ========== 네비게이션 ========== */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  background: rgba(255,255,255,0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  z-index: 100;
+  padding: 16px 0;
+}
+.nav-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav-logo {
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: -0.02em;
+}
+.nav-logo span { color: var(--accent); }
+.nav-links {
+  display: flex;
+  gap: 28px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.nav-links a {
+  color: var(--text-secondary);
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--accent); }
+@media (max-width: 640px) {
+  .nav-links { gap: 16px; font-size: 13px; }
+  .nav-inner { padding: 0 20px; }
+}
+
+/* ========== 히어로 섹션 ========== */
+.hero {
+  background: var(--bg-dark);
+  color: white;
+  padding: 140px 32px 100px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -200px; right: -200px;
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, rgba(255,138,128,0.08) 0%, transparent 70%);
+  border-radius: 50%;
+}
+.hero-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  position: relative;
+}
+.hero-tag {
+  display: inline-block;
+  background: rgba(255,138,128,0.12);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  padding: 8px 16px;
+  border-radius: 24px;
+  margin-bottom: 24px;
+  border: 1px solid rgba(255,138,128,0.2);
+}
+.hero-name {
+  font-size: clamp(40px, 6vw, 64px);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+.hero-name-en {
+  font-size: clamp(20px, 2.5vw, 26px);
+  font-weight: 500;
+  color: var(--accent);
+  margin-bottom: 32px;
+  letter-spacing: -0.01em;
+}
+.hero-headline {
+  font-size: clamp(20px, 2.4vw, 26px);
+  font-weight: 500;
+  color: #cbd5e1;
+  margin-bottom: 12px;
+  line-height: 1.55;
+  max-width: 720px;
+  letter-spacing: -0.02em;
+}
+.hero-headline strong { color: white; font-weight: 700; }
+.hero-headline .accent { color: var(--accent); font-weight: 700; }
+
+.hero-sub {
+  font-size: 16px;
+  color: #94a3b8;
+  margin-bottom: 40px;
+  max-width: 640px;
+  line-height: 1.7;
+}
+
+.hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 40px;
+}
+.hero-tags span {
+  background: rgba(255,255,255,0.06);
+  color: #cbd5e1;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 7px 14px;
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.hero-cta {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 24px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 10px;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+.btn-primary {
+  background: var(--accent);
+  color: var(--bg-dark);
+}
+.btn-primary:hover {
+  background: var(--accent-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(255,138,128,0.3);
+}
+.btn-secondary {
+  background: transparent;
+  color: white;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+.btn-secondary:hover {
+  background: rgba(255,255,255,0.05);
+  border-color: rgba(255,255,255,0.4);
+}
+
+/* ========== 통계 섹션 ========== */
+.stats {
+  background: var(--bg-darker);
+  color: white;
+  padding: 60px 32px;
+  border-top: 1px solid rgba(255,138,128,0.1);
+}
+.stats-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 40px;
+  text-align: center;
+}
+.stat-item .number {
+  font-size: clamp(36px, 5vw, 48px);
+  font-weight: 800;
+  color: var(--accent);
+  letter-spacing: -0.03em;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+.stat-item .label {
+  font-size: 14px;
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+/* ========== 섹션 공통 ========== */
+section.content {
+  padding: 100px 32px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.section-label {
+  display: inline-block;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.section-title {
+  font-size: clamp(28px, 4vw, 38px);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-bottom: 16px;
+  color: var(--text-primary);
+}
+.section-desc {
+  font-size: 17px;
+  color: var(--text-secondary);
+  margin-bottom: 60px;
+  max-width: 720px;
+  line-height: 1.75;
+}
+
+/* ========== About 섹션 ========== */
+#about { background: var(--bg-section); padding: 100px 32px; }
+#about .inner { max-width: 1100px; margin: 0 auto; }
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+.skill-card {
+  background: white;
+  padding: 28px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  transition: all 0.25s;
+}
+.skill-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(10,14,39,0.08);
+  border-color: var(--accent);
+}
+.skill-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(255,138,128,0.12);
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+.skill-card h3 {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  letter-spacing: -0.01em;
+}
+.skill-card p {
+  font-size: 14.5px;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+/* ========== Experience 타임라인 ========== */
+.timeline {
+  position: relative;
+  padding-left: 40px;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 11px; top: 6px; bottom: 6px;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--accent), var(--border) 80%);
+}
+.timeline-item {
+  position: relative;
+  padding-bottom: 48px;
+}
+.timeline-item:last-child { padding-bottom: 0; }
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -34px; top: 8px;
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 3px solid white;
+  box-shadow: 0 0 0 2px var(--accent);
+}
+.timeline-item.current::before {
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 0 2px var(--accent); }
+  50% { box-shadow: 0 0 0 6px rgba(255,138,128,0.3); }
+}
+.timeline-period {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.05em;
+  margin-bottom: 6px;
+}
+.timeline-company {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 4px;
+}
+.timeline-role {
+  font-size: 15px;
+  color: var(--text-secondary);
+  margin-bottom: 14px;
+  font-weight: 500;
+}
+.current-badge {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--bg-dark);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 12px;
+  margin-left: 10px;
+  vertical-align: middle;
+  letter-spacing: 0.05em;
+}
+.timeline-content {
+  background: var(--bg-section);
+  padding: 24px 28px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+}
+.timeline-content ul {
+  list-style: none;
+  padding: 0;
+}
+.timeline-content li {
+  padding-left: 22px;
+  position: relative;
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+.timeline-content li:last-child { margin-bottom: 0; }
+.timeline-content li::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 11px;
+  width: 6px; height: 6px;
+  background: var(--accent);
+  border-radius: 50%;
+}
+.timeline-content li strong { color: var(--text-primary); font-weight: 600; }
+
+/* ========== Highlights ========== */
+#highlights { background: var(--bg-section); padding: 100px 32px; }
+#highlights .inner { max-width: 1100px; margin: 0 auto; }
+.highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+.highlight-card {
+  background: white;
+  padding: 32px 28px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+  transition: all 0.25s;
+}
+.highlight-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(10,14,39,0.08);
+}
+.highlight-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 4px;
+  background: var(--accent);
+}
+.highlight-num {
+  font-size: 38px;
+  font-weight: 800;
+  color: var(--accent);
+  letter-spacing: -0.03em;
+  margin-bottom: 12px;
+  line-height: 1;
+}
+.highlight-card h4 {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  letter-spacing: -0.01em;
+}
+.highlight-card p {
+  font-size: 14.5px;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+/* ========== Education & Awards ========== */
+.edu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+.edu-card {
+  background: var(--bg-section);
+  padding: 28px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+}
+.edu-card .label {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.edu-card h4 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  letter-spacing: -0.01em;
+}
+.edu-card .meta {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+.edu-card .desc {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+/* ========== Contact ========== */
+#contact {
+  background: var(--bg-dark);
+  color: white;
+  padding: 100px 32px;
+  text-align: center;
+}
+#contact .inner { max-width: 720px; margin: 0 auto; }
+#contact h2 {
+  font-size: clamp(32px, 4.5vw, 44px);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+#contact h2 .accent { color: var(--accent); }
+#contact p.intro {
+  font-size: 17px;
+  color: #cbd5e1;
+  margin-bottom: 40px;
+  line-height: 1.7;
+}
+.contact-email {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255,138,128,0.1);
+  border: 1px solid rgba(255,138,128,0.3);
+  padding: 18px 32px;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--accent);
+  transition: all 0.2s;
+}
+.contact-email:hover {
+  background: rgba(255,138,128,0.18);
+  transform: translateY(-2px);
+}
+
+/* ========== Footer ========== */
+footer {
+  background: var(--bg-darker);
+  color: #64748b;
+  padding: 32px;
+  text-align: center;
+  font-size: 13px;
+  border-top: 1px solid rgba(255,255,255,0.05);
+}
+
+/* ========== 모바일 ========== */
+@media (max-width: 640px) {
+  section.content, #about, #highlights, #contact { padding: 70px 20px; }
+  .hero { padding: 120px 20px 80px; }
+  .stats { padding: 40px 20px; }
+  .stats-inner { gap: 24px; }
+  .timeline { padding-left: 30px; }
+  .timeline-content { padding: 18px 20px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== 네비게이션 ===== -->
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">Joshua<span>.</span></div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#highlights">Highlights</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== 히어로 ===== -->
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-tag">PR COMMUNICATIONS · 15 YEARS</div>
+    <h1 class="hero-name">최영환</h1>
+    <div class="hero-name-en">Joshua Choi</div>
+
+    <p class="hero-headline">
+      <strong>B2C부터 B2B까지,</strong><br>
+      <strong>언론홍보부터 사내커뮤니케이션까지,</strong><br>
+      <strong>사회공헌 기획부터 <span class="accent">ESG 브랜딩</span>까지.</strong>
+    </p>
+
+    <p class="hero-sub">
+      홍보팀을 리딩하는 실무형 팀장으로 15년의 경력을 보유하고 있습니다.
+      스타트업부터 대기업까지 다양한 환경에서 PR 업무를 수행해왔습니다.
+    </p>
+
+    <div class="hero-tags">
+      <span>Public Relations</span>
+      <span>Crisis Management</span>
+      <span>Internal Communication</span>
+      <span>Social Impact</span>
+      <span>ESG</span>
+      <span>IR</span>
+    </div>
+
+    <div class="hero-cta">
+      <a href="#experience" class="btn btn-primary">
+        경력 살펴보기 →
+      </a>
+      <a href="#contact" class="btn btn-secondary">
+        연락하기
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ===== 통계 ===== -->
+<section class="stats">
+  <div class="stats-inner">
+    <div class="stat-item">
+      <div class="number">15</div>
+      <div class="label">Years in PR</div>
+    </div>
+    <div class="stat-item">
+      <div class="number">6</div>
+      <div class="label">Companies</div>
+    </div>
+    <div class="stat-item">
+      <div class="number">5+</div>
+      <div class="label">Industries</div>
+    </div>
+    <div class="stat-item">
+      <div class="number">1</div>
+      <div class="label">Grand Prize</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== About / 핵심역량 ===== -->
+<section id="about">
+  <div class="inner">
+    <div class="section-label">CORE COMPETENCIES</div>
+    <h2 class="section-title">핵심 역량</h2>
+    <p class="section-desc">
+      15년간 다양한 산업군에서 쌓아온 PR Communications의 실무 역량입니다.
+      각 영역에서 전략 수립부터 실행까지 직접 핸들링한 경험을 보유하고 있습니다.
+    </p>
+
+    <div class="about-grid">
+      <div class="skill-card">
+        <div class="skill-icon">P</div>
+        <h3>언론홍보</h3>
+        <p>홍보기획 및 매체 전략 핸들링, IR 관련 기획기사 발제(영문 포함). 부정 매체 관리 및 관계 개선.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">R</div>
+        <h3>리스크 관리</h3>
+        <p>위기관리 커뮤니케이션 매뉴얼 제작 및 실행. 부정기사 대응으로 노출률 3% 이하 유지.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">C</div>
+        <h3>콘텐츠 운영</h3>
+        <p>SNS 콘텐츠 기획 및 컨셉 정의, 인플루언서 마케팅, 채널 팔로워 연 150% 성장 경험.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">E</div>
+        <h3>ESG 기획</h3>
+        <p>회사 사회공헌 기획 및 진행. 안전운전 캠페인 등 Social Impact 프로그램 수행.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">I</div>
+        <h3>IR/PR 리포트</h3>
+        <p>데이터 기반 실적발표 브리프 작성, 영문 IR 보도자료 배포, 대내외 기관 응대.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">L</div>
+        <h3>조직 관리</h3>
+        <p>홍보팀 조직 세팅 및 리딩, 팀원 KPI 설정 및 평가, 언론홍보 매뉴얼 통한 교육 진행.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Experience / 경력 ===== -->
+<section id="experience" class="content">
+  <div class="section-label">CAREER TIMELINE</div>
+  <h2 class="section-title">경력 사항</h2>
+  <p class="section-desc">
+    총 16년 6개월의 경력 중 홍보 경력 15년. 증권, 주류, 화장품, 교육, 모빌리티, 푸드테크까지
+    다양한 산업의 PR을 경험했습니다.
+  </p>
+
+  <div class="timeline">
+    <div class="timeline-item current">
+      <div class="timeline-period">2023.01 — 2025.12</div>
+      <div class="timeline-company">㈜프레시지 <span class="current-badge">CURRENT</span></div>
+      <div class="timeline-role">커뮤니케이션팀 / 수석 (팀장)</div>
+      <div class="timeline-content">
+        <ul>
+          <li><strong>연합사 홍보 총괄</strong> — 프레시지 외 3개 자회사 PR 프로세스 정립, 연간 61건 보도자료 기획</li>
+          <li><strong>리스크 매니지먼트</strong> — 24년 부정기사 0건 달성, IR 부정기사 방어 매뉴얼 운영</li>
+          <li><strong>내부 커뮤니케이션</strong> — M&A 후 통합 사보 'PIONEER' 발간, 임원 타운홀 개최</li>
+          <li><strong>대외 협력</strong> — 중기부 장관 포상 공적조서 작성, 농정원 푸드테크 행사 100% 참여</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-period">2020.12 — 2022.10</div>
+      <div class="timeline-company">㈜그린카</div>
+      <div class="timeline-role">브랜드실 / PR · SNS 총괄 매니저</div>
+      <div class="timeline-content">
+        <ul>
+          <li><strong>플랫폼 PR</strong> — 카셰어링 업계 No.1 브랜드 이미지 구축, 기획 PR로 노출 30+, 언급 120+ 달성</li>
+          <li><strong>위기관리</strong> — 서비스 장애 대응으로 35개 매체 문의 중 부정 노출 5.7%로 제한</li>
+          <li><strong>SNS 운영</strong> — 페이스북·인스타그램·유튜브·블로그 통합 운영, 팬 수 연 150% 성장</li>
+          <li><strong>ESG 캠페인</strong> — 'START SAFE' 안전운전 캠페인 기획, 10,142명 참여 / 사고율 9% 감소</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-period">2019.11 — 2020.11</div>
+      <div class="timeline-company">㈜아이스크림에듀</div>
+      <div class="timeline-role">PR 사회공헌팀 / 팀장</div>
+      <div class="timeline-content">
+        <ul>
+          <li><strong>PR팀 빌딩</strong> — 인력 구성, 응대 매뉴얼 제작, 언론홍보 핸들링 전반 셋업</li>
+          <li><strong>부정기사 0건</strong> — 미디어 릴레이션을 통한 부정기사 발제 100% 방어</li>
+          <li><strong>브랜드 메시지</strong> — "No.1 초등 자존감", "문해력이 답이다" 캠페인 개발</li>
+          <li><strong>사회공헌</strong> — 강남구청 다문화 가정 지원, 3개년 2,000명 규모 프로젝트</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-period">2017.08 — 2019.09</div>
+      <div class="timeline-company">㈜잇츠한불</div>
+      <div class="timeline-role">IR홍보팀 / 홍보담당 과장 (팀장 대행)</div>
+      <div class="timeline-content">
+        <ul>
+          <li><strong>코스피 상장사 PR</strong> — 연간 부정이슈 1% 내외 유지, 보도자료 180건 릴리즈</li>
+          <li><strong>해외 시장 PR</strong> — 중국 타오바오몰·면세점 매출 상승 기여 (영문/국문 기사 발제)</li>
+          <li><strong>PI 기획</strong> — 반기별 CEO 인터뷰 기획으로 회사 비전·가치관 전파</li>
+          <li><strong>인플루언서 마케팅</strong> — 최화정·김기수 등 섭외 및 바이럴 영상 기획</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-period">2014.06 — 2017.07</div>
+      <div class="timeline-company">㈜롯데아사히주류</div>
+      <div class="timeline-role">마케팅팀 / 홍보담당 대리</div>
+      <div class="timeline-content">
+        <ul>
+          <li><strong>외국계 주류 PR</strong> — 부정기사 발제 0건, 보도자료 180건 릴리즈</li>
+          <li><strong>SNS 성장</strong> — 페이스북 팬 수 운영 기간 동안 500% 성장</li>
+          <li><strong>사회공헌 기획</strong> — '아사히수퍼드라이 엔젤링 합창단' 등 4건 진행</li>
+          <li><strong>PPL·협찬</strong> — 영화·드라마 배급사 제품 노출 조율로 브랜드 인지도 강화</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-period">2008.04 — 2014.05</div>
+      <div class="timeline-company">㈜메리츠증권</div>
+      <div class="timeline-role">홍보팀 / 홍보담당 대리</div>
+      <div class="timeline-content">
+        <ul>
+          <li><strong>금융 PR 베이스</strong> — 5년간 월 평균 60+ 기사 노출, 부정기사 10건 미만</li>
+          <li><strong>대언론 상품 홍보</strong> — 'THE CMA Plus' 종합 PR 기획 및 브랜드 슬로건 정립</li>
+          <li><strong>PI 진행</strong> — 대표이사 PI, 신년사 작성, 기자간담회 핸들링</li>
+          <li><strong>🏆 대한민국커뮤니케이션 대상</strong> — 2010년 전자사보부문 대상 수상</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 주요 성과 ===== -->
+<section id="highlights">
+  <div class="inner">
+    <div class="section-label">KEY RESULTS</div>
+    <h2 class="section-title">주요 성과</h2>
+    <p class="section-desc">
+      숫자로 정리한 PR 활동의 결과들입니다. 각각의 성과는 전략적 기획과
+      매체 핸들링의 결과물입니다.
+    </p>
+
+    <div class="highlights-grid">
+      <div class="highlight-card">
+        <div class="highlight-num">0건</div>
+        <h4>2024년 부정기사</h4>
+        <p>프레시지 IR 부정기사 방어 시스템 운영으로 연간 부정 노출 0건 달성.</p>
+      </div>
+
+      <div class="highlight-card">
+        <div class="highlight-num">61건</div>
+        <h4>연간 보도자료 기획</h4>
+        <p>프레시지 연합사 PR로 1년간 보도자료 61건 기획, 연결 실적 자료 15건 노출.</p>
+      </div>
+
+      <div class="highlight-card">
+        <div class="highlight-num">150%</div>
+        <h4>SNS 채널 성장</h4>
+        <p>그린카 SNS 채널 운영을 통한 팔로워 기반 연 150% 성장 기록.</p>
+      </div>
+
+      <div class="highlight-card">
+        <div class="highlight-num">9%↓</div>
+        <h4>사고율 감소</h4>
+        <p>'START SAFE' 안전운전 캠페인 기간 내 전년 대비 약 9% 사고 감소.</p>
+      </div>
+
+      <div class="highlight-card">
+        <div class="highlight-num">10,142</div>
+        <h4>캠페인 참여</h4>
+        <p>그린카 안전운전 캠페인 참여자 수. 인앱·웹 동시 운영으로 ESG 가치 입증.</p>
+      </div>
+
+      <div class="highlight-card">
+        <div class="highlight-num">500%</div>
+        <h4>페이스북 팬 성장</h4>
+        <p>롯데아사히주류 SNS 운영 기간 동안 페이스북 팬 수 500% 성장 달성.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Education & Awards ===== -->
+<section class="content">
+  <div class="section-label">EDUCATION & AWARDS</div>
+  <h2 class="section-title">학력 · 수상 · 교육</h2>
+  <p class="section-desc">
+    꾸준한 학습과 전문성 강화를 위한 교육 이수 및 대외 활동 이력입니다.
+  </p>
+
+  <div class="edu-grid">
+    <div class="edu-card">
+      <div class="label">🎓 EDUCATION</div>
+      <h4>목포대학교</h4>
+      <div class="meta">금융보험학과 · 학사</div>
+      <div class="desc">2001.03 — 2008.02 · 학점 4.1 / 4.5</div>
+    </div>
+
+    <div class="edu-card">
+      <div class="label">🏆 AWARD</div>
+      <h4>대한민국커뮤니케이션 대상</h4>
+      <div class="meta">전자사보부문 대상</div>
+      <div class="desc">2010.11 · 한국사보협회 · 메리츠증권 재직 시</div>
+    </div>
+
+    <div class="edu-card">
+      <div class="label">📚 TRAINING</div>
+      <h4>홍보커뮤니케이션과정</h4>
+      <div class="meta">언론홍보·리스크 대처 실무</div>
+      <div class="desc">2010.10 — 12 · 전국경제인연합회 주관</div>
+    </div>
+
+    <div class="edu-card">
+      <div class="label">📚 TRAINING</div>
+      <h4>IR 입문과정</h4>
+      <div class="meta">IR 실무 일반·투자자 대응</div>
+      <div class="desc">2018.06 · 한국IR협회 주관</div>
+    </div>
+
+    <div class="edu-card">
+      <div class="label">🛠 TOOLS</div>
+      <h4>활용 가능 툴</h4>
+      <div class="meta">MS Office (상) · Photoshop (중)</div>
+      <div class="desc">Final Cut Pro (상) · Midjourney (상)</div>
+    </div>
+
+    <div class="edu-card">
+      <div class="label">🌐 LANGUAGE</div>
+      <h4>어학 능력</h4>
+      <div class="meta">English</div>
+      <div class="desc">읽기 (상) · 말하기 (중) · 쓰기 (중)</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section id="contact">
+  <div class="inner">
+    <div class="section-label" style="color: var(--accent);">GET IN TOUCH</div>
+    <h2>함께 일하고 싶으시다면<br><span class="accent">언제든 연락주세요.</span></h2>
+    <p class="intro">
+      새로운 기회나 협업, 혹은 PR 관련 이야기를 나누고 싶으시다면
+      이메일로 편하게 연락 주세요.
+    </p>
+    <a href="mailto:tradecyh@gmail.com" class="contact-email">
+      ✉ tradecyh@gmail.com
+    </a>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer>
+  © 2026 Joshua Choi (최영환). All rights reserved.
+</footer>
+
+<script>
+// 스크롤 시 네비 그림자 추가
+const nav = document.querySelector('nav');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 20) {
+    nav.style.boxShadow = '0 4px 20px rgba(0,0,0,0.06)';
+  } else {
+    nav.style.boxShadow = 'none';
+  }
+});
+</script>
+
+</body>
+</html>
